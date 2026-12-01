@@ -35,7 +35,7 @@ function checkMember() {
         memberMessage.textContent = '';
         member.classList.remove('invalid');
     } else {
-        memberMessage.textContent = 'A member number looks like ER-0001.';
+        memberMessage.textContent = 'A member no looks like ER-0001.';
         member.classList.add('invalid');
     }
 }

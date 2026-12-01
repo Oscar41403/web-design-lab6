@@ -5,7 +5,7 @@ include 'includes/header.php';[cite: 18]
 <main>
     <h2>Membership Application Form</h2>
     <form action="process-register.php" method="post">[cite: 21]
-        <label for="first-name">First Name:</label>
+        <label for="first-nam">First Name:</label>
         <input type="text" id="first-name" name="first_name" required>
 
         <label for="last-name">Last Name:</label>
